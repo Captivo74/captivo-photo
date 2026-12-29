@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Espace photographe — Captivo</title>
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1">
+<style>
+.shell{min-height:100vh;display:flex}
+.side{width:250px;flex-shrink:0;display:flex;flex-direction:column;gap:4px;padding:32px 18px;background:#070605;border-right:1px solid var(--line)}
+.side .tab{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 14px;text-align:left;border:0;border-left:2px solid transparent;background:transparent;color:#d8d1c4;font:500 13px var(--sans);letter-spacing:.06em}
+.side .tab:hover{color:var(--gold);background:var(--bg3)}
+.side .tab.on{color:var(--gold);background:var(--bg3);border-left-color:var(--gold)}
+.badge{min-width:22px;height:22px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:var(--bg);font:600 11px var(--sans)}
+.mainp{flex:1;min-width:0;padding:44px 52px 80px}
+.mainp h1{font-size:52px;margin-bottom:12px}
+.sub{margin:0 0 32px;color:var(--mut2);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:32px}
+.stat{cursor:pointer;text-align:left;padding:24px;color:var(--ink);border:1px solid var(--line2);background:var(--bg2)}
+.stat small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut3);margin-bottom:12px}
+.stat b{font:300 50px/1 var(--serif);color:var(--gold)}
+.list{display:flex;flex-direction:column;gap:12px}
+.item{padding:22px 26px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;border:1px solid var(--line2);background:var(--bg2);border-left:2px solid var(--line2)}
+.item.pending{border-left-color:var(--gold)}.item.accepted{border-left-color:#3a5a3e}.item.unread{border-left-color:var(--gold)}
+.dbox{width:64px;text-align:center;flex-shrink:0}.dbox b{display:block;font:300 34px/1 var(--serif);color:var(--gold)}.dbox small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut3)}
+.grow{flex:1 1 260px;min-width:0}
+.grow .t{margin:0 0 4px;font:400 24px var(--serif);color:var(--head)}
+.grow .m{margin:0 0 6px;font-size:14px;color:#d6cfc1}
+.grow .q{margin:0;font-size:14px;color:var(--mut2);white-space:pre-wrap}
+.btn.sm{padding:11px 18px;min-height:42px;font-size:11px;letter-spacing:.16em}
+.btn.mute{background:transparent;color:var(--mut2);border-color:#3b3326}
+.btn.danger{background:transparent;color:var(--err);border-color:#5a2f25}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.acal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.acal .wd{text-align:center;padding:6px 0;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--mut3)}
+.acal button{position:relative;aspect-ratio:1/1;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:transparent;color:var(--ink);border:1px solid var(--line2);font:400 15px var(--sans);cursor:pointer}
+.acal button.past{color:#5c564b;cursor:not-allowed}
+.acal button.open{background:#1a160f;border-color:var(--gold)}
+.acal button.bk{background:#2c4430;border-color:#3a5a3e}
+.acal button.sel{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.acal button small{font-size:10px;color:var(--gold2)}
+.acal button.sel small{color:var(--bg)}.acal button.bk small{color:#cfe8d3}
+.acal button.blank{visibility:hidden}
+.slotrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 0 0 14px;min-height:48px;border:1px solid var(--line2);background:#100e0b}
+.slotrow span{font:500 15px var(--sans)}
+.slotrow em{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.x{cursor:pointer;width:46px;height:46px;background:none;border:0;color:var(--mut3);font-size:20px}
+.x:hover{color:var(--err)}
+.preset{cursor:pointer;min-height:38px;padding:0 12px;background:none;border:1px dashed #3b3326;color:var(--mut2);font:400 13px var(--sans)}
+.preset:hover{border-color:var(--gold);color:var(--gold)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.thumbs div{position:relative;aspect-ratio:1/1;border:1px solid var(--line2);background:var(--bg3)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.thumbs button{position:absolute;top:6px;right:6px;width:34px;height:34px;background:rgba(10,9,8,.85);border:1px solid #5a2f25;color:var(--err);cursor:pointer;font-size:16px}
+.drop{border:1px dashed #4a3f2c;padding:26px 16px;text-align:center;color:var(--mut2);font-size:14px;cursor:pointer;display:block}
+.drop:hover{border-color:var(--gold);color:var(--gold)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:200;background:var(--gold);color:var(--bg);padding:14px 22px;font:500 14px var(--sans);box-shadow:0 10px 30px rgba(0,0,0,.5);display:none;max-width:calc(100% - 32px)}
+.toast.err{background:var(--err)}
+.login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.login .card{width:100%;max-width:440px;padding:44px 36px;border-top:2px solid var(--gold)}
+.prog{height:4px;background:var(--line2);margin-top:12px}.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .2s}
+@media (max-width:860px){
+  .shell{flex-direction:column}
+  .side{width:auto;flex-direction:row;flex-wrap:wrap;padding:12px;border-right:0;border-bottom:1px solid var(--line)}
+  .side .brand{width:100%;margin-bottom:4px!important}.side .foot{display:none}
+  .side .tab{min-height:42px;font-size:12px;padding:0 10px;border-left:0;border-bottom:2px solid transparent}
+  .side .tab.on{border-bottom-color:var(--gold)}
+  .mainp{padding:26px 16px 70px}.mainp h1{font-size:40px}
+  .item{padding:18px}
+}
+</style>
+</head>
+<body>
+
+<div id="loginView" class="login" hidden>
+  <div class="card">
+    <p style="margin:0;font:400 28px var(--serif);letter-spacing:.36em;color:var(--gold)">CAPTIVO</p>
+    <p style="margin:4px 0 30px;font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--mut3)">Espace photographe</p>
+    <form id="loginForm" style="display:flex;flex-direction:column;gap:14px">
+      <div class="field"><label class="l" for="lEmail">E-mail</label><input id="lEmail" type="email" autocomplete="username" required></div>
+      <div class="field"><label class="l" for="lPass">Mot de passe</label><input id="lPass" type="password" autocomplete="current-password" required minlength="8"></div>
+      <button class="btn" type="submit" id="lBtn">Se connecter</button>
+      <p class="err" id="lErr" hidden></p>
+      <p class="okmsg" id="lOk" hidden></p>
+    </form>
+    <div id="firstBox" hidden style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line)">
+      <p style="margin:0 0 10px;font-size:14px;color:var(--mut2)">Première connexion ? Crée ton compte administrateur avec l'e-mail et le mot de passe ci-dessus.</p>
+      <button class="btn ghost sm" id="signupBtn" style="width:100%">Créer mon compte admin</button>
+    </div>
+    <p style="margin:24px 0 0;text-align:center"><a href="./" style="font-size:13px;color:var(--mut3)">← Retour au site</a></p>
+  </div>
+</div>
+
+<div id="appView" class="shell" hidden>
+  <nav class="side" aria-label="Menu admin">
+    <div class="brand" style="padding:0 14px;margin-bottom:30px">
+      <p style="margin:0;font:400 26px var(--serif);letter-spacing:.36em;color:var(--gold)">CAPTIVO</p>
+      <p style="margin:4px 0 0;font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--mut3)">Espace photographe</p>
+    </div>
+    <button class="tab" data-t="dash">Tableau de bord</button>
+    <button class="tab" data-t="agenda">Agenda</button>
+    <button class="tab" data-t="req">Demandes <span class="badge" id="bReq" hidden></span></button>
+    <button class="tab" data-t="gal">Galeries privées</button>
+    <button class="tab" data-t="photos">Photos du site</button>
+    <button class="tab" data-t="msg">Messages <span class="badge" id="bMsg" hidden></span></button>
+    <div class="foot" style="margin-top:auto;padding:18px 14px 0;border-top:1px solid var(--line)">
+      <p style="margin:0 0 2px;font-size:13px;color:var(--ink);word-break:break-all" id="who"></p>
+      <a href="./" target="_blank" style="font-size:12px;color:var(--mut3);display:block;margin:6px 0">Voir le site ↗</a>
+      <button class="btn mute sm" id="logout" style="width:100%;margin-top:8px">Déconnexion</button>
+    </div>
+  </nav>
+  <main class="mainp" id="view"></main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="js/config.js?v=1"></script>
+<script src="js/admin.js?v=1"></script>
+</body>
+</html>

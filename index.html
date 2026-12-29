@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Captivo — Photographe en Haute-Savoie et Savoie</title>
+<meta name="description" content="Steven, photographe en Haute-Savoie (74) et Savoie (73) : portrait, couple, grossesse, nouveau-né, famille et sport. Réservez votre séance en ligne.">
+<meta property="og:title" content="Captivo — Photographe">
+<meta property="og:description" content="Portraits, couples, familles, sport… Réservez votre séance en Haute-Savoie et Savoie.">
+<meta property="og:image" content="img/steven.jpg">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+
+<header class="top">
+  <div class="hdr">
+    <a class="logo" href="#accueil" aria-label="Captivo, accueil"><b>CAPTIVO</b><span>Photographe</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main" id="nav" aria-label="Menu principal">
+      <a class="nl" href="#accueil" data-r="accueil">Accueil</a>
+      <a class="nl" href="#presentation" data-r="presentation">Présentation</a>
+      <div class="dd-wrap">
+        <button class="nl" id="galBtn" data-r="galerie" aria-expanded="false">Galerie
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="dd" id="dd"><p>Les univers</p><div class="grid" id="ddList"></div></div>
+      </div>
+      <a class="nl" href="#tarifs" data-r="tarifs">Tarifs</a>
+      <a class="nl" href="#reservation" data-r="reservation">Réservation</a>
+      <a class="btn ghost" href="#contact" style="padding:13px 24px;min-height:44px">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ACCUEIL -->
+<section data-page="accueil">
+  <div class="hero">
+    <div class="bg" id="heroBg"></div>
+    <div class="frame"></div>
+    <div class="in"><div class="wrap">
+      <div class="kicker">Photographe · Haute-Savoie &amp; Savoie</div>
+      <h1>Des images qui <em>vous ressemblent</em>.</h1>
+      <p>Portraits, couples, grossesse, nouveau-nés, familles, animaux, sport et paysages. Des séances simples, des photos qui durent.</p>
+      <div class="row">
+        <button class="btn" id="heroGal">Voir la galerie</button>
+        <a class="btn light" href="#reservation">Réserver une séance</a>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="wrap sec">
+    <div class="sechead">
+      <div><p class="eyebrow">01 — Galerie</p><h2>Huit univers, <em>un seul regard</em></h2></div>
+      <p class="side">Choisissez un univers pour découvrir mes photos et accéder à votre galerie privée.</p>
+    </div>
+    <div class="tiles" id="tiles"></div>
+  </div>
+
+  <div class="band"><div class="wrap sec split">
+    <img class="pic" src="img/steven.jpg" alt="Portrait de Steven, photographe" loading="lazy">
+    <div class="txt">
+      <p class="eyebrow">02 — Le photographe</p>
+      <h2 style="margin-bottom:26px">Moi, c'est <em>Steven</em>.</h2>
+      <p style="margin:0 0 36px">Photographe passionné en Haute-Savoie et en Savoie depuis quelques années. Mon truc : le portrait et le sport. Des séances simples, sans pression, et des photos qui vous ressemblent.</p>
+      <a class="btn ghost" href="#presentation">Me découvrir</a>
+    </div>
+  </div></div>
+
+  <div class="wrap sec">
+    <p class="eyebrow">03 — Comment ça se passe</p>
+    <h2 style="margin-bottom:56px">Trois étapes, <em>zéro stress</em></h2>
+    <div class="steps">
+      <div><b>I</b><h3>On en parle</h3><p>Vous m'écrivez, on choisit ensemble le lieu, la date et l'ambiance.</p></div>
+      <div><b>II</b><h3>La séance</h3><p>Un moment détendu, je vous guide du début à la fin.</p></div>
+      <div><b>III</b><h3>Vos photos</h3><p>Retouchées et livrées dans votre galerie privée, à télécharger.</p></div>
+    </div>
+    <div style="margin-top:72px;text-align:center"><a class="btn" href="#reservation">Réserver une séance</a></div>
+  </div>
+</section>
+
+<!-- PRESENTATION -->
+<section data-page="presentation" hidden>
+  <div class="wrap sec split">
+    <img class="pic" src="img/steven.jpg" alt="Portrait de Steven, photographe" style="max-width:500px">
+    <div class="txt">
+      <p class="eyebrow">Présentation</p>
+      <h1 style="margin-bottom:30px">Moi, c'est <em>Steven</em>.</h1>
+      <p>J'ai 29 ans et je fais de la photo depuis quelques années. Je ne suis pas un studio : je photographie sur mon temps libre, par passion. Ça me laisse le temps de prendre le mien avec vous.</p>
+      <p>Mes deux terrains de jeu préférés : <span style="color:var(--gold)">le portrait</span>, pour capter un regard vrai, et <span style="color:var(--gold)">le sport</span>, pour figer l'action au bon moment. Mais je photographie aussi les couples, les familles, les animaux et les paysages.</p>
+      <p>Pendant la séance, je vous guide simplement, sans pression, pour que vous oubliiez l'appareil. Ensuite, je retouche chaque photo moi-même et je les dépose dans votre galerie privée, à télécharger en haute définition.</p>
+      <div class="facts">
+        <div><small>Secteur</small><span>Haute-Savoie (74) et Savoie (73)</span></div>
+        <div><small>Spécialités</small><span>Portrait et sport</span></div>
+        <div><small>Matériel</small><span>Nikon D3300 · 70-300 mm</span></div>
+      </div>
+      <a class="btn" href="#reservation">Travaillons ensemble</a>
+    </div>
+  </div>
+</section>
+
+<!-- STYLE -->
+<section data-page="galerie" hidden>
+  <div class="wrap sec" style="padding-bottom:48px">
+    <p class="crumb"><a href="#accueil">Accueil</a> &nbsp;/&nbsp; Galerie &nbsp;/&nbsp; <span style="color:var(--gold)" id="crumbStyle"></span></p>
+    <h1 id="styleTitle" style="margin-bottom:44px;font-size:clamp(48px,7vw,84px)"></h1>
+    <div class="photos" id="stylePhotos"></div>
+
+    <div class="priv">
+      <div>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#d6b678" stroke-width="1.3" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="1"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
+        <h2>Galerie <em>privée</em></h2>
+        <p>Vous avez fait une séance ? Entrez le mot de passe reçu par mail pour voir et télécharger vos photos.</p>
+      </div>
+      <form id="privForm" style="display:flex;flex-direction:column;gap:12px">
+        <label class="l" for="pw" style="color:var(--gold)">Mot de passe</label>
+        <div class="row" style="gap:10px"><input id="pw" type="text" autocomplete="off" autocapitalize="characters" placeholder="Ex. LAC-4821" style="flex:1 1 180px;letter-spacing:.12em" required><button class="btn" type="submit" id="pwBtn">Ouvrir</button></div>
+        <p class="err" id="pwErr" hidden></p>
+      </form>
+    </div>
+    <div class="privres" id="privRes" hidden>
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-bottom:28px">
+        <div><p style="margin:0 0 6px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut3)">Bienvenue</p><p style="margin:0;font:400 32px var(--serif)" id="privTitle"></p></div>
+        <button class="btn" id="dlAll"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Tout télécharger</button>
+      </div>
+      <div class="grid" id="privGrid"></div>
+      <p style="margin:24px 0 0;font-size:13px;color:var(--mut3)">Les liens de téléchargement restent valables 2 heures. Revenez avec votre mot de passe quand vous voulez.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section data-page="tarifs" hidden>
+  <div class="wrap sec">
+    <p class="eyebrow">Tarifs</p>
+    <h1 style="margin-bottom:20px">Les <em>séances</em></h1>
+    <p class="lead" style="margin:0 0 56px">Des prix doux, sans chrono : on prend le temps qu'il faut. Toutes les photos réussies sont retouchées et livrées dans votre galerie privée.</p>
+    <div class="offers" id="offers"></div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section data-page="reservation" hidden>
+  <div class="wrap sec">
+    <p class="eyebrow">Réservation</p>
+    <h1 style="margin-bottom:18px">Réservez votre <em>séance</em></h1>
+    <p class="lead" style="margin:0 0 56px">Je photographie sur mon temps libre : seules les dates que j'ouvre dans l'agenda sont réservables. Je confirme votre rendez-vous par e-mail sous 24 h.</p>
+
+    <div id="bookForm" class="book">
+      <div class="steps2">
+        <div class="card"><p class="stp">1 — Type de séance</p><div class="chips" id="bTypes"></div></div>
+        <div class="card">
+          <div class="calhead"><p class="stp" style="margin:0">2 — Le jour</p>
+            <div class="calnav"><button id="mPrev" aria-label="Mois précédent">‹</button><span id="mLabel"></span><button id="mNext" aria-label="Mois suivant">›</button></div></div>
+          <div class="cal" id="cal"></div>
+          <div class="legend"><span><i style="border:1px solid #5a4c33;background:#15120e"></i>Date ouverte</span><span><i style="background:#d6b678"></i>Sélectionnée</span><span><i style="border:1px solid #1c1913"></i>Non disponible</span></div>
+          <p id="calInfo" style="margin:14px 0 0;font-size:14px;color:var(--mut3)"></p>
+          <p style="margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut2)">Aucune date ne vous convient ? <a href="#contact" style="font-weight:500">Proposez-moi un jour</a></p>
+        </div>
+        <div class="card"><p class="stp">3 — Le créneau</p><div id="slotBox"><p style="margin:0;color:var(--mut3)">Choisissez d'abord un jour dans l'agenda.</p></div></div>
+        <div class="card"><p class="stp">4 — Vos coordonnées</p>
+          <div class="two">
+            <div class="field"><label class="l" for="bName">Nom et prénom *</label><input id="bName" autocomplete="name" required></div>
+            <div class="field"><label class="l" for="bPhone">Téléphone</label><input id="bPhone" type="tel" autocomplete="tel"></div>
+            <div class="field full"><label class="l" for="bEmail">E-mail *</label><input id="bEmail" type="email" autocomplete="email" required></div>
+            <div class="field full"><label class="l" for="bMsg">Lieu souhaité, envies, nombre de personnes…</label><textarea id="bMsg" rows="4"></textarea></div>
+          </div>
+        </div>
+      </div>
+      <aside class="sum">
+        <p style="margin:0;font:300 32px var(--serif);color:var(--head)">Votre <em>récapitulatif</em></p>
+        <hr style="border:0;height:1px;background:var(--line2);margin:0">
+        <div><small>Séance</small><div class="v" id="sType"></div></div>
+        <div><small>Date</small><div class="v no" id="sDate">À choisir</div></div>
+        <div><small>Heure</small><div class="v no" id="sSlot">À choisir</div></div>
+        <div><small>Tarif</small><div style="font:300 30px var(--serif);color:var(--gold)" id="sPrice"></div></div>
+        <hr style="border:0;height:1px;background:var(--line2);margin:0">
+        <button class="btn" id="bSubmit">Demander ce rendez-vous</button>
+        <p class="err" id="bErr" hidden></p>
+        <p style="margin:0;font-size:13px;line-height:1.6;color:var(--mut3)">Aucun paiement en ligne. Le rendez-vous est confirmé après validation par e-mail.</p>
+      </aside>
+    </div>
+    <div id="bookDone" class="done" hidden>
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#d6b678" stroke-width="1.3" style="margin:0 auto" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+      <p style="margin:20px 0 12px;font:300 44px/1.1 var(--serif);color:var(--head)">Demande <em>envoyée</em></p>
+      <p style="margin:0 0 6px;font-size:17px" id="doneTxt"></p>
+      <p style="margin:0 0 32px;font-size:15px;color:var(--mut2)">Un e-mail de confirmation vient de vous être envoyé. Je vous réponds sous 24 h.</p>
+      <button class="btn ghost" id="bAgain">Faire une autre réservation</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact" hidden>
+  <div class="wrap sec" style="display:flex;flex-wrap:wrap;gap:72px">
+    <div style="flex:1 1 340px">
+      <p class="eyebrow">Contact</p>
+      <h1 style="margin-bottom:26px">Parlons de votre <em>séance</em></h1>
+      <p class="lead" style="margin:0 0 40px">Dites-moi ce que vous imaginez, je vous réponds sous 48 h.</p>
+      <div style="border-top:1px solid var(--line);padding-top:24px;display:flex;flex-direction:column;gap:18px;font-size:15px">
+        <p style="margin:0"><span class="l" style="display:block;margin-bottom:4px;color:var(--mut3)">E-mail</span><a href="mailto:captivo.contact@gmail.com" style="text-decoration:none">captivo.contact@gmail.com</a></p>
+        <p style="margin:0"><span class="l" style="display:block;margin-bottom:4px;color:var(--mut3)">Zone</span>Haute-Savoie (74) et Savoie (73)</p>
+      </div>
+    </div>
+    <div style="flex:1 1 480px">
+      <form id="cForm" class="two">
+        <div class="field"><label class="l" for="cName">Nom *</label><input id="cName" autocomplete="name" required minlength="2"></div>
+        <div class="field"><label class="l" for="cEmail">E-mail *</label><input id="cEmail" type="email" autocomplete="email" required></div>
+        <div class="field full"><label class="l" for="cType">Type de séance</label><select id="cType"></select></div>
+        <div class="field full"><label class="l" for="cMsg">Votre message *</label><textarea id="cMsg" rows="6" required minlength="2"></textarea></div>
+        <button class="btn full" type="submit" id="cBtn">Envoyer le message</button>
+        <p class="err full" id="cErr" hidden></p>
+      </form>
+      <div id="cDone" class="done" hidden style="padding:56px 40px">
+        <p style="margin:0 0 10px;font:300 40px var(--serif);color:var(--head)">Merci, message <em>bien reçu</em>.</p>
+        <p style="margin:0;color:var(--mut2)">Je reviens vers vous très vite.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="in">
+    <div><p style="margin:0 0 8px;font:400 28px var(--serif);letter-spacing:.38em;color:var(--gold)">CAPTIVO</p><p style="margin:0;font-size:14px;color:var(--mut3)">Photographe · Haute-Savoie &amp; Savoie<br>captivo.contact@gmail.com</p></div>
+    <div style="display:flex;flex-wrap:wrap;gap:4px 28px">
+      <a class="nl" href="#accueil">Accueil</a><a class="nl" href="#presentation">Présentation</a><a class="nl" href="#tarifs">Tarifs</a><a class="nl" href="#reservation">Réservation</a><a class="nl" href="#contact">Contact</a>
+    </div>
+  </div>
+  <p class="copy">© <span id="yr"></span> CAPTIVO · TOUS DROITS RÉSERVÉS</p>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo en grand">
+  <button class="x" id="lbX" aria-label="Fermer">×</button>
+  <button class="p" id="lbP" aria-label="Photo précédente">‹</button>
+  <img id="lbImg" alt="">
+  <button class="n" id="lbN" aria-label="Photo suivante">›</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<script src="js/config.js?v=1"></script>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>
