@@ -389,6 +389,12 @@
     $$('[data-dm]').forEach((b) => (b.onclick = async () => { if (!confirm('Supprimer ce message ?')) return; await sb.from('contact_messages').delete().eq('id', b.dataset.dm); msg(); refreshBadges(); }));
   }
 
+  // ================= Appli installable =================
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./admin-sw.js', { scope: './admin' }).catch(() => {});
+  let installEvt = null;
+  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; $('#installBtn').hidden = false; });
+  window.addEventListener('appinstalled', () => { installEvt = null; $('#installBtn').hidden = true; toast('Appli installée ✓ Retrouve-la sur ton écran d\'accueil.'); });
+  $('#installBtn').onclick = async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; $('#installBtn').hidden = true; };
   window.addEventListener('hashchange', () => { if (!$('#appView').hidden) go(location.hash.replace('#', '')); });
   boot();
 })();
